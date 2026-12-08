@@ -15,7 +15,5 @@ npm-debug.log
 yarn-error.log
 /.fleet
 /.idea
-.env
-.env.*
 !.env.example
-/.vscode/
+config.bat
